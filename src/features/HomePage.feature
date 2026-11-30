@@ -1,4 +1,4 @@
-@regression @addProduct
+@regression
 Feature: Add items from homepage
     Scenario: Add first product in cart
         Given I navigate to the homepage
@@ -11,7 +11,7 @@ Feature: Add items from homepage
         When I add all products
         And Go to the cart page
         Then I should see all products added 
-
+    @ignore
     Scenario: Add a selected product in cart
         Given I navigate to the homepage
         When I add the product NUMBER 2

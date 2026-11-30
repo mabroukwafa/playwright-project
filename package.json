@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "cucumberWithTS": "cucumber-js src/features/*.feature --require-module ts-node/register --require src/step-definitions/*.ts --require src/step-definitions/hooks/*.ts"
+    "cucumberWithTS": "cucumber-js src/features/*.feature --require-module ts-node/register --require src/step-definitions/*.ts --require src/step-definitions/hooks/*.ts",
+    "cucumber": "npx cucumber-js && ts-node ./src/index.ts"
+
   },
   "keywords": [],
   "author": "",
@@ -13,7 +15,7 @@
   "devDependencies": {
     "@cucumber/cucumber": "^13.3.0",
     "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }

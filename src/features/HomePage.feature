@@ -1,3 +1,4 @@
+@regression @addProduct
 Feature: Add items from homepage
     Scenario: Add first product in cart
         Given I navigate to the homepage

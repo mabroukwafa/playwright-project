@@ -5,8 +5,9 @@ import { exec } from "child_process";
 const common = `./src/features/*.feature \
   --require-module ts-node/register \
   --require ./src/step-definitions/**/**/*.ts \
-  --require ./src/utils/cucumber-timeout.ts\
- -f json:./reports/report.json`
+  --require ./src/utils/cucumber-timeout.ts \
+  -f json:./reports/report.json \
+  --format html:./reports/report.html`
 
 //Define an interface for the profiles object
 //It defines an interface where each key is a string and its value is also a string

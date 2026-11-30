@@ -14,7 +14,7 @@ Feature: Add items from homepage
    #@ignore
     Scenario: Add a selected product in cart
         Given I navigate to the homepage
-        When I add the product NUMBER 2
+        When I add the product NUMBER 5
         And Go to the cart page
         Then I should see the selected product added
             

@@ -1,0 +1,270 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "add-items-from-homepage;add-first-product-in-cart",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Add first product in cart",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 6033154299
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1110445300
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I navigate to the homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7488292200
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I click on the first button",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:21"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 108110000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Go to the cart page",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:39"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 25804099
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I should see the first item added",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:43"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 842537200
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "add-items-from-homepage;add-all-products-in-cart",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Add ALL products in cart",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4123516500
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 838360000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "I navigate to the homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 381913099
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I add all products",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1009183799
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "Go to the cart page",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:39"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 54671299
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "I should see all products added",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:48"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1201552299
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "add-items-from-homepage;add-a-selected-product-in-cart",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Add a selected product in cart",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4823873499
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 880442699
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I navigate to the homepage",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1556460000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I add the product NUMBER 2",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:33"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 352151100
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "Go to the cart page",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:39"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 155951900
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "I should see the selected product added",
+            "match": {
+              "location": "src\\step-definitions\\HomePageSteps.ts:53"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1146787899
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "add-items-from-homepage",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Add items from homepage",
+    "tags": [
+      {
+        "name": "@regression",
+        "line": 1
+      }
+    ],
+    "uri": "src\\features\\HomePage.feature"
+  }
+]

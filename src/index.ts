@@ -5,8 +5,8 @@ import { exec } from "child_process";
 const common = `./src/features/*.feature \
   --require-module ts-node/register \
   --require ./src/step-definitions/**/**/*.ts \
-  --require ./src/utils/cucumber-timeout.ts \
-  --tags "not @ignore"`
+  --require ./src/utils/cucumber-timeout.ts\
+ -f json:./reports/report.json`
 
 //Define an interface for the profiles object
 //It defines an interface where each key is a string and its value is also a string
@@ -43,5 +43,5 @@ exec(command, { encoding: 'utf-8'}, (error: Error | null, stdout: string) =>{
     //throw a new error with a simple message
     throw new Error('Some automation test(s) have failed! - Please review.')
   }
-  //terminal : npm run cucumberWithTS regression
+  //terminal : npm run cucumber regression
 });

@@ -24,7 +24,6 @@ When('I click on the first button', async () => {
     firstProduct = await productPage.getFirstProductName(pageFixture.page)
 });
 
-
 When('I add all products',async()=>{
     await productPage.addAllProductToCart(pageFixture.page)
     allproducts = await productPage.getAllProductsName(pageFixture.page)
